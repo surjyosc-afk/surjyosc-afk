@@ -85,7 +85,7 @@ I'm a Computer Science and Engineering student who enjoys exploring technology, 
 
 ---
 
-### 🌐 Let's Connect
+### 🌐 Let's Connect.
 
 \<p align="center">   \<a href="[https://github.com/surjyosc-afk](https://github.com/surjyosc-afk)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://surjyo.my.canva.site/portfolio](https://surjyo.my.canva.site/portfolio)">     \<img src="[https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
 
